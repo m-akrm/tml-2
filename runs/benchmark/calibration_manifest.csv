@@ -1,0 +1,13 @@
+model_id,path,label,attack_family,seed,role,notes
+positive_copy_seed0,/home/mahmoud/ass 2/runs/benchmark/calibration_models/positive_copy_seed0.safetensors,1,copy,0,known_stolen,Target-derived positive that does not require training.
+positive_noisy_seed0,/home/mahmoud/ass 2/runs/benchmark/calibration_models/positive_noisy_seed0.safetensors,1,noisy,0,known_stolen,Target-derived positive that does not require training.
+positive_pruned_seed0,/home/mahmoud/ass 2/runs/benchmark/calibration_models/positive_pruned_seed0.safetensors,1,pruned,0,known_stolen,Target-derived positive that does not require training.
+positive_quantized_seed0,/home/mahmoud/ass 2/runs/benchmark/calibration_models/positive_quantized_seed0.safetensors,1,quantized,0,known_stolen,Target-derived positive that does not require training.
+positive_head_finetune_seed0,/home/mahmoud/ass 2/runs/benchmark/calibration_models/positive_head_finetune_seed0.safetensors,1,head_finetune,0,known_stolen,Target checkpoint with frozen-backbone classifier-head fine-tune.
+positive_full_finetune_seed0,/home/mahmoud/ass 2/runs/benchmark/calibration_models/positive_full_finetune_seed0.safetensors,1,full_finetune,0,known_stolen,Target checkpoint with low-LR full-model fine-tune.
+positive_distilled_seed0,/home/mahmoud/ass 2/runs/benchmark/calibration_models/positive_distilled_seed0.safetensors,1,distilled,0,known_stolen,Fresh student trained on target soft labels.
+negative_scratch_seed1000,/home/mahmoud/ass 2/runs/benchmark/calibration_models/negative_scratch_seed1000.safetensors,0,scratch_same_distribution,1000,known_independent,Independent ResNet-18 trained from scratch on CIFAR-100.
+negative_scratch_seed1001,/home/mahmoud/ass 2/runs/benchmark/calibration_models/negative_scratch_seed1001.safetensors,0,scratch_same_distribution,1001,known_independent,Independent ResNet-18 trained from scratch on CIFAR-100.
+negative_scratch_seed1002,/home/mahmoud/ass 2/runs/benchmark/calibration_models/negative_scratch_seed1002.safetensors,0,scratch_same_distribution,1002,known_independent,Independent ResNet-18 trained from scratch on CIFAR-100.
+negative_scratch_seed1003,/home/mahmoud/ass 2/runs/benchmark/calibration_models/negative_scratch_seed1003.safetensors,0,scratch_same_distribution,1003,known_independent,Independent ResNet-18 trained from scratch on CIFAR-100.
+negative_scratch_seed1004,/home/mahmoud/ass 2/runs/benchmark/calibration_models/negative_scratch_seed1004.safetensors,0,scratch_same_distribution,1004,known_independent,Independent ResNet-18 trained from scratch on CIFAR-100.
